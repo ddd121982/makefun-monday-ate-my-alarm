@@ -18,9 +18,9 @@
 import os
 
 LINE = (
-    "Sorry I'm late \u2014 my keys are in my coat, my coat is in the wash, "
-    "and at 8:03 I'm standing in the laundromat in one shoe, waving at "
-    "my bus through the glass."
+    "Sorry I'm late \u2014 my keys are in my coat, my coat's in the wash, "
+    "and at 8:03 I'm in the laundromat in one shoe, waving at my bus "
+    "through the glass."
 )
 
 
